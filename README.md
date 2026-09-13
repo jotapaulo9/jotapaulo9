@@ -1,6 +1,6 @@
 # README.md
 
-I'm a second-year Computer Science student at the University of Minho, passionate about learning and improving every day—both in programming and in tackling real-world challenges.
+I'm a third-year Computer Science student at the University of Minho, passionate about learning and improving every day, both in programming and in tackling real-world challenges.
 
 ## 🚀 About Me
 
@@ -9,9 +9,10 @@ I'm a second-year Computer Science student at the University of Minho, passionat
 
   * Imperative Programming (C)
   * Functional Programming (Haskell)
-* 💻 Currently working with:
-
   * Object-Oriented Programming (OOP)
+
+* 💻 Currently working with:
+   
   * An ongoing academic project
 
 ## 🌍 Languages
