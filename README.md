@@ -33,7 +33,8 @@ I'm highly motivated to grow as a developer, constantly seeking to:
 
 * C
 * Haskell
-* Object-Oriented Programming (in progress)
+* Java
+* Python (in progress)
 
 ## 📌 Current Focus
 
