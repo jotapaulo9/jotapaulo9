@@ -1,4 +1,4 @@
-# README.md
+# João Paulo
 
 I'm a third-year Computer Science student at the University of Minho, passionate about learning and improving every day, both in programming and in tackling real-world challenges.
 
