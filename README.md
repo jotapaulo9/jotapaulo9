@@ -2,26 +2,26 @@
 
 I'm a third-year Computer Science student at the University of Minho, passionate about learning and improving every day, both in programming and in tackling real-world challenges.
 
-## 🚀 About Me
+## About Me
 
-* 🎓 Studying Computer Science at the University of Minho
-* 📚 Strong foundation in:
+* Studying Computer Science at the University of Minho
+* Strong foundation in:
 
   * Imperative Programming (C)
   * Functional Programming (Haskell)
   * Object-Oriented Programming (OOP)
 
-* 💻 Currently working with:
+* Currently working with:
    
   * An ongoing academic project
 
-## 🌍 Languages
+## Languages
 
 🇵🇹 Portuguese — Native  
 🇬🇧 English — Fluent  
 🇪🇸 Spanish — Intermediate  
 
-## 🌱 Mindset
+## Mindset
 
 I'm highly motivated to grow as a developer, constantly seeking to:
 
@@ -29,16 +29,16 @@ I'm highly motivated to grow as a developer, constantly seeking to:
 * Write cleaner and more efficient code
 * Take on new challenges that push me forward
 
-## 🛠️ Skills
+## Skills
 
 * C
 * Haskell
 * Java
 * Python (in progress)
 
-## 📌 Current Focus
+## Current Focus
 
-* Deepening my understanding of OOP concepts
+* Deepening my understanding of OOP and python concepts
 * Developing a project as part of my coursework
 * Expanding my practical programming experience
 
