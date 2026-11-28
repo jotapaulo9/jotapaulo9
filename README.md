@@ -1,19 +1,12 @@
 # João Paulo
 
-I'm a third-year Computer Science student at the University of Minho, passionate about learning and improving every day, both in programming and in tackling real-world challenges.
 
 ## About Me
 
-* Studying Computer Science at the University of Minho
-* Strong foundation in:
+I'm a third-year Computer Science student at the University of Minho, passionate about learning and improving every day, both in programming and in tackling real-world challenges.
 
-  * Imperative Programming (C)
-  * Functional Programming (Haskell)
-  * Object-Oriented Programming (OOP)
+I enjoy learning by doing, taking on challenges, and turning ideas into practical solutions. I also value teamwork and collaboration, as I believe sharing ideas and learning from others are essential parts of becoming a better developer.
 
-* Currently working with:
-   
-  * An ongoing academic project
 
 ## Languages
 
@@ -23,25 +16,13 @@ I'm a third-year Computer Science student at the University of Minho, passionate
 
 ## Mindset
 
-I'm highly motivated to grow as a developer, constantly seeking to:
-
-* Improve my problem-solving skills
-* Write cleaner and more efficient code
-* Take on new challenges that push me forward
+I'm highly motivated to grow as a developer. I value curiosity, persistence, and teamwork, and I believe that every challenge 
+is an opportunity to develop new skills and grow both personally and professionally.
 
 ## Skills
 
 * C
 * Haskell
 * Java
-* Python (in progress)
+* Python
 
-## Current Focus
-
-* Deepening my understanding of OOP and python concepts
-* Developing a project as part of my coursework
-* Expanding my practical programming experience
-
-## 📫 Let's Connect
-
-I'm always open to learning opportunities, collaboration, and new challenges!
